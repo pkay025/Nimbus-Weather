@@ -11,3 +11,13 @@ export default function App() {
     </SafeAreaProvider>
   );
 }
+<<<<<<< HEAD
+=======
+
+const styles = StyleSheet.create({
+  container: {
+    flex: 1,
+    backgroundColor: '#f5f5f5'
+  },
+});
+>>>>>>> bcedc109bf63f47ecbc435a8026f5f1c872dc142
