@@ -11,8 +11,6 @@ export default function App() {
     </SafeAreaProvider>
   );
 }
-<<<<<<< HEAD
-=======
 
 const styles = StyleSheet.create({
   container: {
@@ -20,4 +18,3 @@ const styles = StyleSheet.create({
     backgroundColor: '#f5f5f5'
   },
 });
->>>>>>> bcedc109bf63f47ecbc435a8026f5f1c872dc142
