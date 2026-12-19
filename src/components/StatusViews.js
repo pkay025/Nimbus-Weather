@@ -42,7 +42,7 @@ export function WelcomeView({ onUseLocation, onSearch }) {
   return (
     <View style={styles.center}>
       <MaterialCommunityIcons name="weather-partly-cloudy" size={84} color={colors.text} />
-      <Text style={styles.title}>Welcome to WeatherBug</Text>
+      <Text style={styles.title}>Welcome to Nimbus Weather</Text>
       <Text style={styles.body}>
         Get the current conditions, hourly and 5-day forecasts, and air quality for anywhere in
         the world.

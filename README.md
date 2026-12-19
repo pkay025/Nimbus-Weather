@@ -1,4 +1,4 @@
-# WeatherBug
+# Nimbus Weather
 
 A cross-platform weather app built with React Native and Expo. Search any city, or use your location, to see current conditions, forecasts and air quality.
 
@@ -34,7 +34,7 @@ A cross-platform weather app built with React Native and Expo. Search any city, 
 
 ```bash
 git clone https://github.com/pkay025/WeatherBug.git
-cd WeatherBug
+cd WeatherBug   # folder keeps the repository name
 npm install
 ```
 

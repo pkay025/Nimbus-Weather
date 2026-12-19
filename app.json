@@ -1,7 +1,7 @@
 {
   "expo": {
-    "name": "WeatherBug",
-    "slug": "WeatherBug",
+    "name": "Nimbus Weather",
+    "slug": "nimbus-weather",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
@@ -9,7 +9,7 @@
     "ios": {
       "supportsTablet": true,
       "infoPlist": {
-        "NSLocationWhenInUseUsageDescription": "WeatherBug uses your location to show the weather where you are."
+        "NSLocationWhenInUseUsageDescription": "Nimbus Weather uses your location to show the weather where you are."
       }
     },
     "android": {
@@ -29,7 +29,7 @@
       [
         "expo-location",
         {
-          "locationWhenInUsePermission": "WeatherBug uses your location to show the weather where you are."
+          "locationWhenInUsePermission": "Nimbus Weather uses your location to show the weather where you are."
         }
       ],
       "expo-font",
